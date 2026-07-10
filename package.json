@@ -1,0 +1,12 @@
+{
+  "name": "dcard-jsonl",
+  "version": "0.1.0",
+  "description": "Generate a Markdown dataset card from JSONL label counts and field coverage.",
+  "type": "module",
+  "scripts": {
+    "start": "node --experimental-strip-types src/cli.ts",
+    "test": "node --experimental-strip-types --test tests/"
+  },
+  "author": "Beatriz Costa",
+  "license": "MIT"
+}
