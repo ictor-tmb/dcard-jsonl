@@ -59,3 +59,11 @@ test("top labels sort by count then name", () => {
     ["MX", 2],
   ]);
 });
+
+test("empty input keeps every counter at zero", () => {
+  const stats = statsFrom([]);
+  assert.equal(stats.rows, 0);
+  assert.equal(stats.invalid, 0);
+  assert.equal(stats.labels.size, 0);
+  assert.equal(coverage(stats, "rtype"), 0);
+});
